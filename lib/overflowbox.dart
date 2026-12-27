@@ -1,8 +1,10 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() => runApp(MyApp());
 
 class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
   // It is the root widget of your application.
   @override
   Widget build(BuildContext context) {
@@ -19,12 +21,12 @@ class MyApp extends StatelessWidget {
 }
 
 class MyHomePage extends StatelessWidget {
+  const MyHomePage({super.key});
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: Text("OverflowBox Widget"),
-      ),
+      appBar: AppBar(title: Text("OverflowBox Widget")),
       body: Center(
         child: Container(
           height: 100.0,
@@ -35,7 +37,7 @@ class MyHomePage extends StatelessWidget {
             maxHeight: 200.0,
             maxWidth: 200.0,
             child: Container(
-              color: Colors.red.withOpacity(0.5),
+              color: Colors.red.withValues(alpha: 0.5),
               //height: double.infinity,
               //width: double.infinity,
             ),

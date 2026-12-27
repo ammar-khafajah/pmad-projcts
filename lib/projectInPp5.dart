@@ -1,23 +1,23 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() => runApp(MyApp());
 
 class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
   // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Flutter Demo',
-      theme: ThemeData(
-        primarySwatch: Colors.blue,
-      ),
+      theme: ThemeData(primarySwatch: Colors.blue),
       home: MyHomePage(title: 'Product layout'),
     );
   }
 }
 
 class MyHomePage extends StatelessWidget {
-  MyHomePage({required this.title});
+  const MyHomePage({super.key, required this.title});
   final String title;
 
   @override
@@ -29,35 +29,41 @@ class MyHomePage extends StatelessWidget {
         padding: EdgeInsets.fromLTRB(2.0, 10.0, 2.0, 10.0),
         children: <Widget>[
           ProductBox(
-              name: "iPhone",
-              description: "iPhone is the stylist phone ever",
-              price: 1000,
-              image: "iphone.png"),
+            name: "iPhone",
+            description: "iPhone is the stylist phone ever",
+            price: 1000,
+            image: "iphone.png",
+          ),
           ProductBox(
-              name: "Pixel",
-              description: "Pixel is the most featureful phone ever",
-              price: 800,
-              image: "pixel.png"),
+            name: "Pixel",
+            description: "Pixel is the most featureful phone ever",
+            price: 800,
+            image: "pixel.png",
+          ),
           ProductBox(
-              name: "Laptop",
-              description: "Laptop is most productive development tool",
-              price: 2000,
-              image: "laptop.png"),
+            name: "Laptop",
+            description: "Laptop is most productive development tool",
+            price: 2000,
+            image: "laptop.png",
+          ),
           ProductBox(
-              name: "Tablet",
-              description: "Tablet is the most useful device ever for meeting",
-              price: 1500,
-              image: "tablet.png"),
+            name: "Tablet",
+            description: "Tablet is the most useful device ever for meeting",
+            price: 1500,
+            image: "tablet.png",
+          ),
           ProductBox(
-              name: "Pendrive",
-              description: "Pendrive is useful storage medium",
-              price: 100,
-              image: "drive.png"),
+            name: "Pendrive",
+            description: "Pendrive is useful storage medium",
+            price: 100,
+            image: "drive.png",
+          ),
           ProductBox(
-              name: "Floppy Drive",
-              description: "Floppy drive is useful rescue storage medium",
-              price: 20,
-              image: "flopy.png"),
+            name: "Floppy Drive",
+            description: "Floppy drive is useful rescue storage medium",
+            price: 20,
+            image: "flopy.png",
+          ),
         ],
       ),
     );
@@ -65,11 +71,13 @@ class MyHomePage extends StatelessWidget {
 }
 
 class ProductBox extends StatelessWidget {
-  ProductBox(
-      {required this.name,
-      required this.description,
-      required this.price,
-      required this.image});
+  const ProductBox({
+    super.key,
+    required this.name,
+    required this.description,
+    required this.price,
+    required this.image,
+  });
   final String name;
   final String description;
   final int price;
@@ -86,7 +94,7 @@ class ProductBox extends StatelessWidget {
           // يساعدنا في التحكم في موضع عناصر واجهة المستخدم الفرعية بطريقة مرنة
           mainAxisAlignment: MainAxisAlignment.spaceEvenly,
           children: <Widget>[
-            Image.asset("assets/appimages/" + image),
+            Image.asset("assets/appimages/$image"),
             Expanded(
               child: Container(
                 padding: EdgeInsets.all(5),
@@ -95,10 +103,9 @@ class ProductBox extends StatelessWidget {
                   // المساحة قبل وبعد العنصر الفرعي الأول والأخير
                   mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                   children: <Widget>[
-                    Text(this.name,
-                        style: TextStyle(fontWeight: FontWeight.bold)),
-                    Text(this.description),
-                    Text("Price: " + this.price.toString()),
+                    Text(name, style: TextStyle(fontWeight: FontWeight.bold)),
+                    Text(description),
+                    Text("Price: $price"),
                   ],
                 ),
               ),
