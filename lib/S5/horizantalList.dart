@@ -13,7 +13,8 @@ class MyApp extends StatelessWidget {
       home: Scaffold(
         appBar: AppBar(title: Text(title)),
         body: Container(
-          margin: EdgeInsets.symmetric(vertical: 25.0),
+          margin: EdgeInsets.symmetric(vertical: 25.0), //symmetric يعني متناظر
+          //هامش من الأعلى والأسفل 25
           height: 150.0,
           child: ListView(
             scrollDirection: Axis.horizontal,
@@ -29,6 +30,7 @@ class MyApp extends StatelessWidget {
                 ),
               ),
               Container(
+                // each container represent an item
                 width: 148.0,
                 color: Colors.green,
                 child: Stack(

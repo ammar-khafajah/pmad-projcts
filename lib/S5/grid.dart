@@ -51,15 +51,18 @@ class SelectCard extends StatelessWidget {
   final Choice choice;
   @override
   Widget build(BuildContext context) {
-    final TextStyle? textStyle = Theme.of(context).textTheme.titleSmall;
+    final TextStyle? textStyle = Theme.of(context).textTheme.titleLarge;
     return Card(
       color: Colors.lightBlueAccent,
       child: Center(
         child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.center,
+          mainAxisSize:
+              MainAxisSize.min, // the item does note take its full size
+          crossAxisAlignment:
+              CrossAxisAlignment.center, //تحديد مكان بداية توزيع العناصر
           children: <Widget>[
             Expanded(
+              // الأيقونة تتوسع بمقدار الفراغ المتاح
               child: Icon(choice.icon, size: 50.0, color: textStyle?.color),
             ),
             Text(choice.title, style: textStyle),

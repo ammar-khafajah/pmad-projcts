@@ -9,17 +9,19 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final appTitle = 'Flutter Basic List Demo';
+    const appTitle = 'Flutter Basic List Demo';
     return MaterialApp(
       title: appTitle,
       home: Scaffold(
         appBar: AppBar(title: Text(appTitle)),
         body: ListView(
           children: <Widget>[
+            // Widget is the type of children
             ListTile(
               leading: Icon(Icons.map),
               title: Text('Map'),
               subtitle: Text('Map of my home'),
+              tileColor: Colors.cyan,
             ),
             ListTile(
               leading: Icon(Icons.photo_album),
