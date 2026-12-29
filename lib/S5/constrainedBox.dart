@@ -16,10 +16,9 @@ class MyApp extends StatelessWidget {
         body: Container(
           // يتم تطبيق قيود على الحاوية
           // يتمدد بما يتوافق مع حجم الأب
-          constraints: BoxConstraints.expand(
+          constraints: BoxConstraints.expand(//يتوسع بالقدر المتاح له
             height:
-                Theme.of(context).textTheme.headlineMedium!.fontSize! * 1.1 +
-                200.0,
+                Theme.of(context).textTheme.headlineMedium!.fontSize! * 1.1 +200.0,
           ),
           padding: EdgeInsets.all(8.0),
           color: Colors.red[600],
@@ -27,8 +26,7 @@ class MyApp extends StatelessWidget {
           transform: Matrix4.rotationZ(0.1),
           child: Text(
             'AMW Course',
-            style: Theme.of(context).textTheme.headlineMedium!
-                .copyWith(color: Colors.white),
+            style: Theme.of(context).textTheme.headlineMedium!.copyWith(color: Colors.white),
           ),
         ),
       ),
