@@ -11,7 +11,6 @@ class MyApp extends StatelessWidget {
     return MaterialApp(home: MyHomePage());
   }
 }
-
 class MyHomePage extends StatelessWidget {
   const MyHomePage({super.key});
 
