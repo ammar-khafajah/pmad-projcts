@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   runApp(MyHomePage("The Layouts"));
@@ -8,7 +8,7 @@ class MyHomePage extends StatelessWidget {
   final String title;
   final MyButton button1 = const MyButton();
 
-  MyHomePage(this.title, {super.key});
+  const MyHomePage(this.title, {super.key});
 
   @override
   Widget build(BuildContext context) {

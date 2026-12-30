@@ -1,5 +1,5 @@
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
  
 void main() => runApp(const MyApp());
  
@@ -20,7 +20,7 @@ Widget build(BuildContext context) {
       width: 100.0,
       color: Colors.yellow,
       child: Align(
-        alignment: FractionalOffset(0.2, 0.6),
+        alignment: FractionalOffset(0.2, 0.6),//ازاحة العنصر (x,y)
         child: Container(
           height: 40.0,
           width: 40.0,
@@ -32,4 +32,4 @@ Widget build(BuildContext context) {
     )
   );
 }
-}
+} 

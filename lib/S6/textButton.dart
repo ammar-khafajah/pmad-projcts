@@ -8,7 +8,7 @@ class MyApp extends StatefulWidget {
   const MyApp({super.key});
 
   @override
-  _MyAppState createState() => _MyAppState();
+  State<MyApp> createState() => _MyAppState();//create status inside the state, it initialize the state and return it
 }
 
 class _MyAppState extends State<MyApp> {

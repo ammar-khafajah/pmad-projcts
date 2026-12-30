@@ -55,7 +55,7 @@ setState(() {
         floatingActionButton: FloatingActionButton.extended(
           icon: Icon(Icons.add),
           label: Text("add"),
-          splashColor: Colors.red,
+          splashColor: Colors.red,//اللون الابتدائي
           backgroundColor: Colors.yellow,
           onPressed: () {
             setState(() {
